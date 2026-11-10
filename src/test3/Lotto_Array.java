@@ -7,7 +7,6 @@ public class Lotto_Array {
         ArrayList<Integer> lotto = new ArrayList<>();
         //먼저 숫자를 뽑고 뽑은 값을 검증하고 제거
         for (int i = 0; i <6;i++) {
-            s=Math.random();
 
         }
         System.out.println(lotto);
