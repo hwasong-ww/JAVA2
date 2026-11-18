@@ -18,4 +18,5 @@ public class second extends  First{
         System.out.println("a(s)= "+a);
         System.out.println("b(s)= "+b);
     }
+
 }
